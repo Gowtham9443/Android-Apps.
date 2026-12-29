@@ -1,178 +1,233 @@
-📱 Code Writer – Android Mobile Coding Editor
 
-A lightweight Android code editor for writing and managing programming files on mobile devices.
+# 📱 Code Writer – Android Mobile Code Editor
 
-Code Writer is an Android application project focused on providing a simple and convenient coding environment for mobile users.
+**Write Code. Learn. Build. Create.**
 
-The project aims to support multiple programming languages, local file management, and code preview capabilities without requiring a database or backend server.
+Code Writer is a lightweight Android code editor designed to make programming easier on mobile devices. Create, edit, save, and manage programming files directly from your Android smartphone.
 
-Project Status: Under Development
-📌 Project Overview
-Detail	Information
-Project Name	Code Writer
-Platform	Android
-Application Type	Mobile Code Editor
-Development Environment	Android Studio
-Programming Language	Kotlin / Java
-UI Technology	XML / Jetpack Compose
-Storage	Android Local Storage
-Database	Not Used
-Backend	Not Required
-Internet Requirement	Not required for basic offline features
-✅ Implemented Features
+The application focuses on offline functionality, local file management, syntax highlighting, and code preview without requiring a database or backend server.
 
-This section should contain only features that are currently implemented and tested in the application.
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
+  <img src="https://img.shields.io/badge/Language-Kotlin%20%7C%20Java-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio" />
+  <img src="https://img.shields.io/badge/Backend-Not%20Required-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-Not%20Required-red?style=for-the-badge" />
+</p>
 
-Application dashboard
-Create new code files
-Open existing files
-Edit code
-Save files locally
-Save files with custom names
-Syntax highlighting
-Line numbers
-Dark theme
-Light theme
-File management
-HTML preview
-JavaScript preview
+---
 
-Developer note: Update the checkboxes as each feature is implemented and verified. Do not mark incomplete features as completed.
+## 📌 Project Overview
 
-🧑‍💻 Planned Features
+| Details | Information |
+|---|---|
+| Project Name | Code Writer |
+| Platform | Android |
+| Application Type | Mobile Code Editor |
+| Development Environment | Android Studio |
+| Programming Language | Kotlin / Java |
+| UI Technology | XML / Jetpack Compose |
+| Storage | Android Local Storage |
+| Database | Not Required |
+| Backend | Not Required |
+| Internet | Not Required for basic offline features |
+| Project Status | 🚧 Under Development |
 
-The following features are planned for future releases and may not be available in the current version.
+---
 
-Programming Language Support
-HTML
-CSS
-JavaScript
-Java
-Python
-C
-C++
-PHP
-SQL
-XML
-JSON
-Kotlin
-Dart
-TypeScript
-C#
-Advanced Code Editor
-Automatic indentation
-Automatic bracket closing
-Code autocomplete
-Find and Replace
-Undo and Redo
-Multiple file tabs
-Code formatting
-Adjustable font size
-Word wrap
-Custom editor themes
-File Management
-Create folders
-Rename files
-Delete files
-Import files
-Export files
-Share code files
-Recent files history
-Additional Features
-Integrated code execution
-Error output panel
-Advanced code suggestions
-GitHub integration
-Project management
-Integrated terminal
+## ✨ Key Features
 
-Note: Code editing and code execution are separate capabilities. Execution for each programming language will require an appropriate runtime or compiler.
+### 📝 Code Editing
+- Create new programming files.
+- Open existing code files.
+- Edit and save source code.
+- Save files with custom names.
+- Syntax highlighting.
+- Line number support.
 
-🛠️ Technology Stack
+### 🎨 User Interface
+- Simple and user-friendly dashboard.
+- Dark mode and light mode.
+- Clean and responsive editor interface.
 
-The following technologies are intended for the project. Confirm the actual dependencies and versions in the source code before publishing.
+### 📂 File Management
+- Manage local programming files.
+- Open and save files.
+- Organize coding projects.
 
-Technology	Purpose
-Kotlin / Java	Android application development
-Android Studio	Development environment
-XML / Jetpack Compose	User interface
-Android Storage Access Framework	Local file access
-WebView	Potential HTML/CSS/JavaScript preview
-SharedPreferences / DataStore	Application settings
-🏗️ Project Architecture
+### 🌐 Code Preview
+- HTML preview.
+- CSS styling preview.
+- JavaScript preview.
 
-The intended architecture is:
+> Note: Mark features as implemented only after they have been developed and tested successfully.
 
-text
+---
+
+## 🚀 Programming Language Support
+
+The following languages are planned for future support.
+
+| Language | Status |
+|---|---|
+| HTML | 🔄 Planned |
+| CSS | 🔄 Planned |
+| JavaScript | 🔄 Planned |
+| Java | 🔄 Planned |
+| Python | 🔄 Planned |
+| C | 🔄 Planned |
+| C++ | 🔄 Planned |
+| PHP | 🔄 Planned |
+| SQL | 🔄 Planned |
+| XML | 🔄 Planned |
+| JSON | 🔄 Planned |
+| Kotlin | 🔄 Planned |
+| Dart | 🔄 Planned |
+| TypeScript | 🔄 Planned |
+| C# | 🔄 Planned |
+
+---
+
+## 🛠️ Advanced Features (Future Development)
+
+### Code Editor Enhancements
+- Automatic indentation.
+- Automatic bracket closing.
+- Code autocomplete.
+- Find and Replace.
+- Undo and Redo.
+- Multiple file tabs.
+- Code formatting.
+- Adjustable font size.
+- Word wrapping.
+- Custom editor themes.
+
+### File Management
+- Create folders.
+- Rename files.
+- Delete files.
+- Import and export files.
+- Share code files.
+- Recent files history.
+
+### Developer Tools
+- Integrated code execution.
+- Error output panel.
+- Advanced code suggestions.
+- GitHub integration.
+- Project management.
+- Integrated terminal.
+
+**Important:** Code editing and code execution are different capabilities. Running a programming language requires a suitable runtime, compiler, or execution environment.
+
+---
+
+## 🏗️ Project Architecture
+
+```text
 Code Writer
-    |
-    ├── User Interface
-    |     ├── Dashboard
-    |     ├── Code Editor
-    |     ├── File Manager
-    |     └── Settings
-    |
-    ├── Editor Module
-    |     ├── Text Editing
-    |     ├── Syntax Highlighting
-    |     └── Editor Controls
-    |
-    ├── File Management
-    |     ├── Open Files
-    |     ├── Save Files
-    |     └── Local Storage
-    |
-    └── Preview Module
-          └── WebView (Planned)
+│
+├── User Interface
+│   ├── Dashboard
+│   ├── Code Editor
+│   ├── File Manager
+│   └── Settings
+│
+├── Editor Module
+│   ├── Text Editing
+│   ├── Syntax Highlighting
+│   └── Editor Controls
+│
+├── File Management
+│   ├── Open Files
+│   ├── Save Files
+│   └── Local Storage
+│
+└── Preview Module
+    ├── HTML Preview
+    ├── CSS Preview
+    └── JavaScript Preview
+```
 
-📥 Installation & Setup
-Requirements
-Android Studio
-Android SDK
-JDK version compatible with the project's Gradle configuration
-Android emulator or physical Android device
-Git
-Step 1: Clone Repository
-bash
+---
+
+## 💻 Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Kotlin / Java | Android application development |
+| Android Studio | Development environment |
+| XML / Jetpack Compose | User interface |
+| Android Storage Access Framework | Local file access |
+| WebView | HTML, CSS and JavaScript preview |
+| SharedPreferences / DataStore | Application preferences |
+
+*Confirm actual technologies and dependencies from the project source code.*
+
+---
+
+## 📥 Installation and Setup
+
+### Requirements
+- Android Studio.
+- Android SDK.
+- Compatible JDK.
+- Android Emulator or physical Android device.
+- Git.
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/YOUR_USERNAME/Code-Writer.git
+```
 
-Step 2: Open Project
-Open Android Studio.
-Select Open Project.
-Choose the downloaded Code Writer folder.
-Wait for Gradle synchronization.
-Step 3: Build Application
+### 2. Open the Project
 
-Use Android Studio:
+1. Open Android Studio.
+2. Select **Open Project**.
+3. Choose the downloaded `Code-Writer` folder.
+4. Wait for Gradle synchronization.
 
-Select Build.
-Select Make Project.
-Wait for the build process to finish.
-Step 4: Run Application
-Connect an Android device or start an emulator.
-Enable USB debugging if using a physical device.
-Select the target device.
-Click Run.
-Step 5: Generate APK
+### 3. Build the Application
 
-Use Android Studio:
+1. Select **Build**.
+2. Click **Make Project**.
+3. Wait for the build to complete.
 
-text
+### 4. Run the Application
+
+1. Connect your Android device or start an emulator.
+2. Enable USB debugging if using a physical device.
+3. Select your target device.
+4. Click the **Run** button.
+
+### 5. Generate APK
+
+Navigate to:
+
+```text
 Build → Build Bundle(s) / APK(s) → Build APK(s)
+```
 
+The APK will be generated in the app's build output directory.
 
-Setup information to be confirmed by the developer:
+### Application Configuration
 
-Minimum Android SDK: [Add value]
-Target Android SDK: [Add value]
-Gradle version: [Add value]
-Kotlin version: [Add value]
-Application package name: [Add package name]
-📂 Project Structure
+| Configuration | Value |
+|---|---|
+| Minimum Android SDK | To be updated |
+| Target Android SDK | To be updated |
+| Gradle Version | To be updated |
+| Kotlin Version | To be updated |
+| Package Name | To be updated |
 
-Example structure (adjust to match the actual repository):
+---
 
-text
+## 📂 Project Structure
+
+Example Android Studio project structure:
+
+```text
 Code-Writer/
 │
 ├── app/
@@ -188,103 +243,129 @@ Code-Writer/
 ├── build.gradle
 ├── settings.gradle
 ├── gradle.properties
+│
 └── README.md
+```
 
-🗄️ Database & Backend
+---
 
-Code Writer is designed to operate without a database or backend server.
+## 🔐 Privacy and Offline Support
 
-The project does not require:
+Code Writer is designed with a local-first approach.
 
-Firebase
-SQLite
-Room Database
-MySQL
-MongoDB
-Cloud database
-Backend API
+- No mandatory account registration.
+- No backend server dependency.
+- No mandatory cloud synchronization.
+- Local programming file management.
+- Offline code editing.
+- No database dependency.
 
-Local files can be managed through Android storage APIs.
+The application is intended to work without an internet connection for its basic editing features.
 
-Application preferences can be stored using SharedPreferences or DataStore if implemented.
+Actual permissions, network access, and data handling depend on the implemented application source code.
 
-🔐 Privacy
+---
 
-The intended privacy approach includes:
+## 📸 Screenshots
 
-No mandatory account registration.
-No mandatory cloud synchronization.
-Local file management.
-No database dependency.
-Offline support for basic editing.
+Screenshots will be updated as development progresses.
 
-Actual permissions, network usage, and data handling should be verified against the Android manifest and application source code before release.
+| Home Screen | Code Editor |
+|---|---|
+| Add Home Screenshot | Add Editor Screenshot |
 
-📸 Screenshots
+| File Manager | Settings |
+|---|---|
+| Add File Manager Screenshot | Add Settings Screenshot |
 
-Screenshots will be added after the corresponding screens are implemented and tested.
+### 🎥 Demo Video
 
-Home Screen	Code Editor
-[Add Home Screenshot]	[Add Editor Screenshot]
-File Manager	Settings
-[Add File Manager Screenshot]	[Add Settings Screenshot]
-Demo Video
+Coming Soon!
 
-[Add YouTube or GitHub demo link]
+---
 
-🗺️ Development Roadmap
-Complete application dashboard
-Implement code editor
-Add syntax highlighting
-Implement local file management
-Add dark and light themes
-Implement HTML/CSS/JavaScript preview
-Add advanced editor controls
-Add additional programming languages
-Test on different Android devices
-Prepare production APK
-🤝 Contributing
+## 🗺️ Development Roadmap
 
-Contributions and suggestions are welcome.
+- [ ] Create application dashboard.
+- [ ] Implement code editor.
+- [ ] Add syntax highlighting.
+- [ ] Implement local file management.
+- [ ] Add dark and light themes.
+- [ ] Implement HTML preview.
+- [ ] Implement CSS and JavaScript preview.
+- [ ] Add advanced editor controls.
+- [ ] Add support for additional programming languages.
+- [ ] Improve application performance.
+- [ ] Test on different Android devices.
+- [ ] Prepare production APK.
+- [ ] Publish the first stable release.
 
-Fork this repository.
-Create a feature branch.
-Make your changes.
-Test your changes.
-Submit a Pull Request.
-🐛 Bug Reports
+---
 
-If you find a bug or issue, please open a GitHub Issue with:
+## 🤝 Contributing
 
-Description of the issue
-Steps to reproduce
-Android version
-Device information
-Screenshots or logs (if available)
-📄 License
+Contributions, suggestions, and improvements are welcome!
 
-License: [Choose a license]
+1. Fork this repository.
+2. Create a new feature branch.
+3. Implement your changes.
+4. Test your changes.
+5. Submit a Pull Request.
 
-If using the MIT License, add the MIT LICENSE file to the repository.
+---
 
-👨‍💻 Developer Information
+## 🐛 Bug Reports and Issues
 
-Project: Code Writer
+Found a bug? Please create a GitHub Issue with:
 
-Category: Android Application Development
+- Description of the issue.
+- Steps to reproduce.
+- Android version.
+- Device information.
+- Screenshots or error logs (if available).
 
-Platform: Android
+---
 
-Development Tool: Android Studio
+## 📄 License
 
-Project Type: Mobile Coding Editor
+License: To be decided.
 
-Database: Not Required
+A suitable open-source license, such as MIT, can be added before the public release.
 
-⭐ Support
+---
 
-If you find this project useful, consider giving the repository a ⭐ Star on GitHub.
+## 👨‍💻 Developer Information
 
-Write Code. Learn. Build. Create.
+| Details | Information |
+|---|---|
+| Project | Code Writer |
+| Category | Android Application Development |
+| Platform | Android |
+| IDE | Android Studio |
+| Application Type | Mobile Code Editor |
+| Database | Not Required |
+| Backend | Not Required |
 
-Happy Coding! 🚀
+---
+
+## ⭐ Support the Project
+
+If you find Code Writer useful, please consider:
+
+- ⭐ Starring this repository.
+- 🍴 Forking the project.
+- 🐛 Reporting bugs.
+- 💡 Suggesting new features.
+- 🤝 Contributing to development.
+
+---
+
+<p align="center">
+
+### 📱 Code Writer
+
+**Write Code. Learn. Build. Create.**
+
+Made with ❤️ for developers and coding enthusiasts.
+
+</p>
