@@ -326,20 +326,6 @@ Found a bug? Please create a GitHub Issue with:
 
 ---
 
-## 👨‍💻 Developer Information
-
-| Details | Information |
-|---|---|
-| Project | Code Writer |
-| Category | Android Application Development |
-| Platform | Android |
-| IDE | Android Studio |
-| Application Type | Mobile Code Editor |
-| Database | Not Required |
-| Backend | Not Required |
-
----
-
 ## ⭐ Support the Project
 
 If you find Code Writer useful, please consider:
@@ -352,11 +338,29 @@ If you find Code Writer useful, please consider:
 
 ---
 
+## 👨‍💻 Developer Information
+
+**Developed by Gowtham M**
+
+| Details | Information |
+|---|---|
+| Developer | Gowtham M |
+| Project | Code Writer |
+| Category | Android Application Development |
+| Platform | Android |
+| IDE | Android Studio |
+| Application Type | Mobile Code Editor |
+| Database | Not Required |
+| Backend | Not Required |
+
+---
+
 <p align="center">
 
-### 📱 Code Writer
+**Developed with  by Gowtham M**
 
-**Write Code. Learn. Build. Create.**
+📱 Code Writer – Android Mobile Code Editor
 
+*Write Code. Learn. Build. Create.*
 
 </p>
