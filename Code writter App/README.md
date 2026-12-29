@@ -326,14 +326,6 @@ Found a bug? Please create a GitHub Issue with:
 
 ---
 
-## 📄 License
-
-License: To be decided.
-
-A suitable open-source license, such as MIT, can be added before the public release.
-
----
-
 ## 👨‍💻 Developer Information
 
 | Details | Information |
@@ -366,6 +358,5 @@ If you find Code Writer useful, please consider:
 
 **Write Code. Learn. Build. Create.**
 
-Made with ❤️ for developers and coding enthusiasts.
 
 </p>
